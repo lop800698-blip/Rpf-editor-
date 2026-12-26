@@ -1,0 +1,86 @@
+<resources>
+    <string name="app_name">RPF Editor</string>
+    <string name="app_full_title">GTA V Universal RPF Editor</string>
+    <string name="app_subtitle">RPF7 Binary Inspector &amp; Safe Rebuilder</string>
+
+    <!-- Navigation -->
+    <string name="nav_dashboard">Home</string>
+    <string name="nav_browser">Browser</string>
+    <string name="nav_info">Archive Info</string>
+    <string name="nav_logs">Logs</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Actions -->
+    <string name="action_open_archive">Open RPF Archive</string>
+    <string name="action_extract">Extract</string>
+    <string name="action_extract_all">Extract All</string>
+    <string name="action_extract_folder">Extract Folder</string>
+    <string name="action_extract_selected">Extract Selected</string>
+    <string name="action_replace">Replace</string>
+    <string name="action_import_file">Import File</string>
+    <string name="action_new_folder">New Folder</string>
+    <string name="action_rename">Rename</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_rebuild">Rebuild &amp; Save Copy</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_close">Close</string>
+    <string name="action_clear_logs">Clear Logs</string>
+    <string name="action_export_logs">Export Logs</string>
+    <string name="action_run_validation">Validate Archive</string>
+    <string name="action_open_nested">Open Nested RPF</string>
+    <string name="action_preview_text">Text Preview</string>
+    <string name="action_hex_viewer">Hex Viewer</string>
+    <string name="action_file_info">Details</string>
+    <string name="action_confirm">Confirm</string>
+    <string name="action_discard">Discard Changes</string>
+    <string name="action_create_sample">Create Empty RPF7</string>
+    <string name="action_back_parent_archive">Return to Parent Archive</string>
+    <string name="action_select_all">Select All</string>
+    <string name="action_clear_selection">Clear Selection</string>
+
+    <!-- Dashboard -->
+    <string name="dashboard_hero_badge">RPF7 ENGINE v1.0</string>
+    <string name="dashboard_hero_title">Inspect, edit &amp; rebuild safely</string>
+    <string name="dashboard_hero_body">Streaming binary parser for unencrypted RPF7 and OPEN archives with backup-first rebuilding and zero broad storage permissions.</string>
+    <string name="dashboard_recent_title">Recent Archives</string>
+    <string name="dashboard_recent_empty">No archives opened yet. Tap Open RPF Archive to select a .rpf file using Android Storage Access Framework.</string>
+    <string name="dashboard_active_archive">Active Archive</string>
+    <string name="dashboard_capabilities_title">Engine Support Matrix</string>
+
+    <!-- Browser -->
+    <string name="browser_no_archive_title">No Archive Loaded</string>
+    <string name="browser_no_archive_body">Open a GTA V RPF7 archive from device storage to browse directories, inspect binary entries, preview text, or edit safely.</string>
+    <string name="browser_search_hint">Search entries by name…</string>
+    <string name="browser_empty_folder">This folder is empty.</string>
+    <string name="browser_pending_changes">%1$d pending change(s)</string>
+    <string name="browser_read_only_banner">Read-only mode: %1$s</string>
+
+    <!-- Settings -->
+    <string name="settings_appearance">Appearance</string>
+    <string name="settings_theme_mode">Theme Mode</string>
+    <string name="settings_theme_system">System</string>
+    <string name="settings_theme_dark">Dark</string>
+    <string name="settings_theme_light">Light</string>
+    <string name="settings_safety">Archive Safety</string>
+    <string name="settings_backup_enabled">Auto-Backup Before Save</string>
+    <string name="settings_backup_desc">Always create a .bak copy in app-safe backup directory before writing rebuilt archives.</string>
+    <string name="settings_validate_before_save">Validate Before Saving</string>
+    <string name="settings_validate_before_save_desc">Re-parse and verify header, offsets, names table, and bounds after every rebuild.</string>
+    <string name="settings_default_compression">Preserve Compression</string>
+    <string name="settings_default_compression_desc">Keep original DEFLATE/raw storage state for unmodified files during rebuild.</string>
+    <string name="settings_about">About &amp; Compatibility</string>
+    <string name="settings_storage_note">Uses Android Storage Access Framework (SAF) only. Zero broad storage or root permissions are requested.</string>
+
+    <!-- Content descriptions -->
+    <string name="cd_hero_banner">Abstract technical wireframe banner</string>
+    <string name="cd_folder_icon">Directory entry</string>
+    <string name="cd_binary_icon">Binary file entry</string>
+    <string name="cd_resource_icon">Resource file entry</string>
+    <string name="cd_nested_rpf_icon">Nested RPF archive</string>
+    <string name="cd_sort_menu">Sort entries</string>
+    <string name="cd_navigate_up">Navigate up</string>
+    <string name="cd_more_options">More entry options</string>
+    <string name="cd_clear_search">Clear search query</string>
+    <string name="cd_close_viewer">Close viewer</string>
+    <string name="cd_remove_recent">Remove from recent archives</string>
+</resources>
